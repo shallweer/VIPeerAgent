@@ -11,7 +11,7 @@ This repository contains the conversational agent implementation and an R script
 | [src/](src/) | Python agent workflows, API services, prompts, retrieval, scoring, and referral components |
 | [Visualized_Interactive_Interface/](Visualized_Interactive_Interface/) | Vue, TypeScript, and Vite frontend |
 | [src/Predictive_Model_Calculator/](src/Predictive_Model_Calculator/) | Gate 2 risk prediction, saved model and scaler, and model-development files |
-| [psychological outcomes LLM.R](psychological%20outcomes%20LLM.R) | R analysis of six longitudinal psychological outcomes |
+| [psychological_outcomes_LMM.R](psychological_outcomes_LMM.R) | R analysis of six longitudinal psychological outcomes |
 
 ## Agent implementation
 
@@ -46,7 +46,7 @@ Set `work_dir` near the start of a local copy of the R script to the directory c
 From R started in the repository root, run:
 
 ```r
-source("psychological outcomes LLM.R")
+source("psychological_outcomes_LMM.R")
 sessionInfo()
 ```
 
